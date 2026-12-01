@@ -15,6 +15,7 @@
     nationsPath: 'Nation_icons/',
     wonderIconsPath: 'Wonder_icons/',
     nationsNamesPath: 'data/nation_names.json',
+    constructionNamesPath: 'data/construction_names.json',
     colorsPath: 'data/nation_colors.json',
     wonderNamesPath: 'data/wonder_names_ru.json',
     wonderDetailsPath: 'data/wonder_details.json',

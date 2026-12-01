@@ -106,6 +106,8 @@
 
     // Названия наций (eng <-> ru) — из data/nation_names.json (источник: Nations.json RekMOD).
     let nations = [];
+    /** Unciv unit name → { en, ru } from data/construction_names.json. */
+    let constructionNames = {};
 
     // Map для быстрого поиска: русское название -> английское (строится после загрузки nations).
     let nationMap = new Map();
@@ -1213,6 +1215,26 @@
         return value;
     }
 
+    function labelUnitName(name) {
+        const row = constructionNames[name];
+        if (!row) return name;
+        const en = window.IronLeagueI18n && IronLeagueI18n.getLang && IronLeagueI18n.getLang() === 'en';
+        return en ? (row.en || name) : (row.ru || name);
+    }
+
+    /** ``unit_deaths`` → "Воин ×4, Мечник ×2" (counts match military_deaths). */
+    function formatUnitDeaths(row) {
+        const ud = row && row.unit_deaths;
+        if (!ud || typeof ud !== 'object' || Array.isArray(ud)) return '';
+        const parts = Object.keys(ud).map((name) => ({
+            name,
+            n: Number(ud[name]),
+        })).filter((x) => Number.isFinite(x.n) && x.n > 0);
+        parts.sort((a, b) => b.n - a.n || String(a.name).localeCompare(String(b.name)));
+        if (!parts.length) return '';
+        return parts.map((x) => `${labelUnitName(x.name)} ×${x.n}`).join(', ');
+    }
+
     function compactSurvivorStats(row, isAlive) {
         const items = [];
         const push = (label, value, opts) => {
@@ -1242,6 +1264,10 @@
         if (isAlive && Number.isFinite(Number(row.policies))) push(tt('stat.policies'), row.policies);
         if (Number.isFinite(Number(row.military_deaths))) {
             push(tt('stat.militaryDeaths'), row.military_deaths);
+        }
+        const unitLine = formatUnitDeaths(row);
+        if (unitLine) {
+            push(tt('stat.unitDeaths'), unitLine, { wide: true });
         }
         if (row.first_policy) push(tt('stat.firstPolicy'), displayPolicyName(row.first_policy), { wide: true });
         const branches = Array.isArray(row.policy_branches)
@@ -1726,13 +1752,14 @@
     // Загрузка данных
     async function loadGamesData() {
         try {
-            const [gamesResponse, colorsResponse, wondersResponse, wonderDetailsResponse, capitalsResponse, nationsResponse] = await Promise.all([
+            const [gamesResponse, colorsResponse, wondersResponse, wonderDetailsResponse, capitalsResponse, nationsResponse, constructionsResponse] = await Promise.all([
                 fetchFresh('Games.json'),
                 fetchFresh(CONFIG.colorsPath),
                 fetchFresh(CONFIG.wonderNamesPath),
                 fetchFresh(CONFIG.wonderDetailsPath),
                 fetchFresh(CONFIG.defaultCapitalsPath),
                 fetchFresh(CONFIG.nationsNamesPath),
+                fetchFresh(CONFIG.constructionNamesPath),
             ]);
             if (!gamesResponse.ok) throw new Error(`HTTP ${gamesResponse.status}`);
 
@@ -1775,6 +1802,12 @@
                 rebuildNationMap();
             } else {
                 console.warn('nation_names.json не загружен');
+            }
+
+            if (constructionsResponse.ok) {
+                constructionNames = await constructionsResponse.json() || {};
+            } else {
+                console.warn('construction_names.json не загружен');
             }
 
             const data = await gamesResponse.json();
