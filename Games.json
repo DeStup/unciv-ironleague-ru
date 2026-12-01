@@ -22283,7 +22283,31 @@
           "gold_income": 38,
           "capital_population": 27,
           "max_wonders_built_one_turn": 2,
-          "max_wonders_built_one_turn_at": 102
+          "max_wonders_built_one_turn_at": 102,
+          "military_deaths": 130,
+          "unit_deaths": {
+            "Airship": 1,
+            "Artillery": 11,
+            "Cannon": 3,
+            "Caravel": 2,
+            "Cavalry": 13,
+            "Chariot Archer": 1,
+            "Composite Bowman": 1,
+            "Expeditionary Force": 6,
+            "Galleass": 8,
+            "Gatling Gun": 18,
+            "Infantry": 8,
+            "Knight": 2,
+            "Lancer": 2,
+            "Landship": 9,
+            "Mpiambina": 1,
+            "Musketman": 3,
+            "Paratrooper": 2,
+            "Pikeman": 2,
+            "Rifleman": 28,
+            "Scout": 5,
+            "Tank": 4
+          }
         },
         {
           "name": "Jokeroldsschool",
@@ -22351,7 +22375,27 @@
           "gold": 1641,
           "culture": 474,
           "gold_income": 146,
-          "capital_population": 22
+          "capital_population": 22,
+          "military_deaths": 71,
+          "unit_deaths": {
+            "Cannon": 3,
+            "Caravel": 3,
+            "Chariot Archer": 1,
+            "Composite Bowman": 1,
+            "Crossbowman": 3,
+            "Frigate": 4,
+            "Galleass": 2,
+            "Gatling Gun": 9,
+            "Horseman": 2,
+            "Knight": 21,
+            "Lancer": 1,
+            "Musketman": 4,
+            "Pikeman": 1,
+            "Samurai": 13,
+            "Scout": 1,
+            "Swordsman": 1,
+            "Trebuchet": 1
+          }
         },
         {
           "name": "Ouni0",
@@ -22414,7 +22458,20 @@
           "gold": 715,
           "culture": 192,
           "gold_income": 62,
-          "capital_population": 22
+          "capital_population": 22,
+          "military_deaths": 48,
+          "unit_deaths": {
+            "Airship": 1,
+            "Artillery": 7,
+            "Catapult": 2,
+            "Cavalry": 3,
+            "Gatling Gun": 4,
+            "Great War Infantry": 3,
+            "Infantry": 4,
+            "Landship": 8,
+            "Rifleman": 15,
+            "Scout": 1
+          }
         },
         {
           "name": "Bahahanchiklkm",
@@ -22468,7 +22525,29 @@
           "gold": 2428,
           "culture": 106,
           "gold_income": 122,
-          "capital_population": 18
+          "capital_population": 18,
+          "military_deaths": 131,
+          "unit_deaths": {
+            "Artillery": 12,
+            "Cavalry": 9,
+            "Chariot Archer": 1,
+            "Composite Bowman": 1,
+            "Crossbowman": 1,
+            "Frigate": 11,
+            "Galleass": 9,
+            "Galley": 2,
+            "Gatling Gun": 10,
+            "Great War Infantry": 11,
+            "Horseman": 3,
+            "Impi": 11,
+            "Ironclad": 7,
+            "Lancer": 20,
+            "Musketman": 4,
+            "Privateer": 1,
+            "Rifleman": 11,
+            "Scout": 5,
+            "Trireme": 2
+          }
         },
         {
           "name": "REPUNZEL2882",
@@ -22520,7 +22599,25 @@
           "gold": 1428,
           "culture": 148,
           "gold_income": 87,
-          "capital_population": 37
+          "capital_population": 37,
+          "military_deaths": 54,
+          "unit_deaths": {
+            "Airship": 1,
+            "Anti-Tank Rifle": 5,
+            "Artillery": 4,
+            "Caravel": 2,
+            "Cavalry": 2,
+            "Conquistador": 1,
+            "Expeditionary Force": 2,
+            "Foreign Legion": 2,
+            "Frigate": 6,
+            "Gatling Gun": 8,
+            "Ironclad": 3,
+            "Lancer": 8,
+            "Longswordsman": 1,
+            "Rifleman": 8,
+            "Scout": 1
+          }
         },
         {
           "name": "plplploo",
@@ -22570,7 +22667,21 @@
           "gold": 3005,
           "culture": 24,
           "gold_income": 47,
-          "capital_population": 18
+          "capital_population": 18,
+          "military_deaths": 38,
+          "unit_deaths": {
+            "Chariot Archer": 3,
+            "Composite Bowman": 1,
+            "Crossbowman": 7,
+            "Galleass": 4,
+            "Horseman": 1,
+            "Knight": 1,
+            "Musketman": 11,
+            "Pikeman": 5,
+            "Scout": 2,
+            "Swordsman": 2,
+            "Warrior": 1
+          }
         },
         {
           "name": "AlexUnderHill",
@@ -22620,7 +22731,71 @@
           "gold": 685,
           "culture": 26,
           "gold_income": 16,
-          "capital_population": 11
+          "capital_population": 11,
+          "military_deaths": 67,
+          "unit_deaths": {
+            "Anti-Tank Rifle": 1,
+            "Artillery": 7,
+            "Cannon": 3,
+            "Chariot Archer": 2,
+            "Cossack": 31,
+            "Crossbowman": 7,
+            "Gatling Gun": 2,
+            "Knight": 2,
+            "Longswordsman": 2,
+            "Musketman": 4,
+            "Rifleman": 3,
+            "Scout": 2,
+            "Trebuchet": 1
+          }
+        },
+        {
+          "name": "Barbarians",
+          "nation": "Варвары",
+          "alive": true,
+          "has_capital": false,
+          "capital_taken_by": "",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": null,
+          "policies": null,
+          "policy_branches": [],
+          "first_policy": "",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "",
+          "score": null,
+          "units": null,
+          "strength": null,
+          "science": null,
+          "cities": null,
+          "population": null,
+          "religion": "",
+          "religion_state": "",
+          "pantheon": "",
+          "founder_beliefs": [],
+          "follower_beliefs": [],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": null,
+          "wars_received": null,
+          "military_deaths": 107,
+          "is_barbarian": true,
+          "unit_deaths": {
+            "Archer": 9,
+            "Brute": 74,
+            "Composite Bowman": 1,
+            "Hand-Axe": 12,
+            "Horseman": 2,
+            "Musketman": 1,
+            "Spearman": 1,
+            "Swordsman": 5,
+            "Trireme": 2
+          }
         }
       ],
       "league": {
@@ -23074,7 +23249,15 @@
           "gold": 838,
           "culture": 96,
           "gold_income": -50,
-          "capital_population": 15
+          "capital_population": 15,
+          "military_deaths": 6,
+          "unit_deaths": {
+            "Catapult": 1,
+            "Cavalry": 1,
+            "Lancer": 1,
+            "Rifleman": 2,
+            "Scout": 1
+          }
         },
         {
           "name": "O8DD_ff",
@@ -23151,7 +23334,24 @@
           "gold": 703,
           "culture": 111,
           "gold_income": -74,
-          "capital_population": 15
+          "capital_population": 15,
+          "military_deaths": 62,
+          "unit_deaths": {
+            "Artillery": 1,
+            "Cavalry": 7,
+            "Chariot Archer": 6,
+            "Composite Bowman": 2,
+            "Crossbowman": 6,
+            "Gatling Gun": 3,
+            "Horseman": 1,
+            "Knight": 3,
+            "Lancer": 1,
+            "Musketman": 19,
+            "Pikeman": 1,
+            "Scout": 6,
+            "Spearman": 2,
+            "Swordsman": 4
+          }
         },
         {
           "name": "Ouni0",
@@ -23214,7 +23414,19 @@
           "gold": 623,
           "culture": 132,
           "gold_income": -70,
-          "capital_population": 23
+          "capital_population": 23,
+          "military_deaths": 12,
+          "unit_deaths": {
+            "Ballista": 1,
+            "Crossbowman": 1,
+            "Galley": 1,
+            "Horseman": 1,
+            "Knight": 1,
+            "Musketman": 4,
+            "Scout": 1,
+            "Trebuchet": 1,
+            "Warrior": 1
+          }
         },
         {
           "name": "REPUNZEL2882",
@@ -23264,7 +23476,17 @@
           "gold": 436,
           "culture": 144,
           "gold_income": 26,
-          "capital_population": 15
+          "capital_population": 15,
+          "military_deaths": 40,
+          "unit_deaths": {
+            "Catapult": 2,
+            "Crossbowman": 12,
+            "Konnitsa": 12,
+            "Longswordsman": 5,
+            "Pikeman": 4,
+            "Scout": 1,
+            "Trebuchet": 4
+          }
         },
         {
           "name": "plplploo",
@@ -23317,7 +23539,18 @@
           "gold": 970,
           "culture": 61,
           "gold_income": 106,
-          "capital_population": 16
+          "capital_population": 16,
+          "military_deaths": 23,
+          "unit_deaths": {
+            "Crossbowman": 3,
+            "Knight": 4,
+            "Longswordsman": 1,
+            "Musketman": 3,
+            "Pikeman": 3,
+            "Scout": 1,
+            "Trireme": 1,
+            "Winged Hussar": 7
+          }
         },
         {
           "name": "Bahahanchiklkm",
@@ -23367,7 +23600,26 @@
           "gold": 768,
           "culture": 102,
           "gold_income": 21,
-          "capital_population": 11
+          "capital_population": 11,
+          "military_deaths": 83,
+          "unit_deaths": {
+            "Artillery": 3,
+            "Cannon": 1,
+            "Cavalry": 10,
+            "Chariot Archer": 3,
+            "Composite Bowman": 1,
+            "Crossbowman": 5,
+            "Gatling Gun": 9,
+            "Horseman": 1,
+            "Knight": 2,
+            "Lancer": 5,
+            "Longswordsman": 1,
+            "Mohawk Warrior": 1,
+            "Musketman": 17,
+            "Pikeman": 4,
+            "Rifleman": 14,
+            "Spearman": 6
+          }
         },
         {
           "name": "Svin_309",
@@ -23416,7 +23668,17 @@
           "gold": 480,
           "culture": 26,
           "gold_income": 5,
-          "capital_population": 12
+          "capital_population": 12,
+          "military_deaths": 20,
+          "unit_deaths": {
+            "Archer": 1,
+            "Chariot Archer": 8,
+            "Composite Bowman": 5,
+            "Pikeman": 2,
+            "Scout": 2,
+            "Swordsman": 1,
+            "Warrior": 1
+          }
         },
         {
           "name": "Laste2187",
@@ -23459,7 +23721,66 @@
           "gold": 39,
           "culture": 25,
           "gold_income": -1,
-          "capital_population": 12
+          "capital_population": 12,
+          "military_deaths": 16,
+          "unit_deaths": {
+            "Chariot Archer": 4,
+            "Composite Bowman": 2,
+            "Horseman": 1,
+            "Longswordsman": 2,
+            "Scout": 2,
+            "Spearman": 1,
+            "Swordsman": 3,
+            "Trebuchet": 1
+          }
+        },
+        {
+          "name": "Barbarians",
+          "nation": "Варвары",
+          "alive": true,
+          "has_capital": false,
+          "capital_taken_by": "",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": null,
+          "policies": null,
+          "policy_branches": [],
+          "first_policy": "",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "",
+          "score": null,
+          "units": null,
+          "strength": null,
+          "science": null,
+          "cities": null,
+          "population": null,
+          "religion": "",
+          "religion_state": "",
+          "pantheon": "",
+          "founder_beliefs": [],
+          "follower_beliefs": [],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": null,
+          "wars_received": null,
+          "military_deaths": 217,
+          "is_barbarian": true,
+          "unit_deaths": {
+            "Archer": 12,
+            "Brute": 136,
+            "Composite Bowman": 9,
+            "Hand-Axe": 18,
+            "Horseman": 15,
+            "Pikeman": 1,
+            "Spearman": 13,
+            "Swordsman": 12,
+            "Trireme": 1
+          }
         }
       ],
       "league": {
