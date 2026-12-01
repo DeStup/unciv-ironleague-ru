@@ -22958,6 +22958,542 @@
           "stop": false
         }
       }
+    },
+    {
+      "id": 70,
+      "version": "4.22.17 (Build 1281)",
+      "number": "IronLeague-S2G2",
+      "season": 2,
+      "players": [
+        {
+          "name": "REPUNZEL2882",
+          "nation": "Болгария"
+        },
+        {
+          "name": "Click4x",
+          "nation": "Маурья"
+        },
+        {
+          "name": "O8DD_ff",
+          "nation": "Ацтеки"
+        },
+        {
+          "name": "Bahahanchiklkm",
+          "nation": "Ирокезы"
+        },
+        {
+          "name": "Ouni0",
+          "nation": "Рим"
+        },
+        {
+          "name": "plplploo",
+          "nation": "Польша"
+        },
+        {
+          "name": "Laste2187",
+          "nation": "Зимбабве"
+        },
+        {
+          "name": "Svin_309",
+          "nation": "Майсур"
+        }
+      ],
+      "winner": "Ацтеки",
+      "map": "Perlin",
+      "playerCount": 8,
+      "endedOnTurn": "116",
+      "victoryType": "CC",
+      "survivors": [
+        {
+          "name": "Click4x",
+          "nation": "Маурья",
+          "alive": true,
+          "has_capital": true,
+          "capital_taken_by": "",
+          "conquered_capitals": [
+            {
+              "nation": "Майсур",
+              "city": "Некрополис"
+            }
+          ],
+          "ideology": "Свобода",
+          "wonders": [
+            "The Pyramids",
+            "Big Ben",
+            "Leaning Tower of Pisa",
+            "Mausoleum of Halicarnassus",
+            "Sistine Chapel",
+            "The Great Lighthouse",
+            "Colossus",
+            "Great Mosque of Djenne",
+            "Machu Picchu"
+          ],
+          "wonders_built": [
+            "The Pyramids",
+            "Big Ben",
+            "Leaning Tower of Pisa",
+            "Mausoleum of Halicarnassus",
+            "Sistine Chapel",
+            "The Great Lighthouse",
+            "Colossus"
+          ],
+          "techs": 42,
+          "policies": 17,
+          "policy_branches": [
+            "Воля",
+            "Коммерция"
+          ],
+          "first_policy": "Воля",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "Индустриальная",
+          "score": 1032,
+          "units": 36,
+          "strength": 10669,
+          "science": 349,
+          "cities": 12,
+          "population": 141,
+          "religion": "Hinduism",
+          "religion_state": "Усилена",
+          "pantheon": "Goddess of Love",
+          "founder_beliefs": [
+            "Reliquary",
+            "Religious Troubadours"
+          ],
+          "follower_beliefs": [
+            "Viharas",
+            "Followers of Refined Crafts"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": 99,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 2,
+          "wars_received": 2,
+          "production": 402,
+          "gold": 838,
+          "culture": 96,
+          "gold_income": -50,
+          "capital_population": 15
+        },
+        {
+          "name": "O8DD_ff",
+          "nation": "Ацтеки",
+          "alive": true,
+          "has_capital": true,
+          "capital_taken_by": "",
+          "conquered_capitals": [
+            {
+              "nation": "Зимбабве",
+              "city": "Великий Зимбабве"
+            },
+            {
+              "nation": "Ирокезы",
+              "city": "Onoondaga"
+            }
+          ],
+          "ideology": "Автократия",
+          "wonders": [
+            "Terracotta Army",
+            "Temple of Artemis",
+            "Angkor Wat",
+            "Himeji Castle",
+            "Brandenburg Gate",
+            "Statue of Zeus",
+            "The Great Library",
+            "Petra",
+            "Stonehenge",
+            "Great Wall"
+          ],
+          "wonders_built": [
+            "Terracotta Army",
+            "Temple of Artemis",
+            "Angkor Wat",
+            "Himeji Castle",
+            "Brandenburg Gate",
+            "Statue of Zeus"
+          ],
+          "techs": 43,
+          "policies": 22,
+          "policy_branches": [
+            "Воля",
+            "Честь",
+            "Рационализм"
+          ],
+          "first_policy": "",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "Индустриальная",
+          "score": 1028,
+          "units": 43,
+          "strength": 10913,
+          "science": 296,
+          "cities": 10,
+          "population": 119,
+          "religion": "Buddhism",
+          "religion_state": "Усилена",
+          "pantheon": "Ritual Sacrifice",
+          "founder_beliefs": [
+            "Sanctified Innovations",
+            "Salat"
+          ],
+          "follower_beliefs": [
+            "Divine inspiration",
+            "Religious Community"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": 112,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 2,
+          "wars_received": 2,
+          "production": 453,
+          "gold": 703,
+          "culture": 111,
+          "gold_income": -74,
+          "capital_population": 15
+        },
+        {
+          "name": "Ouni0",
+          "nation": "Рим",
+          "alive": true,
+          "has_capital": true,
+          "capital_taken_by": "",
+          "conquered_capitals": [],
+          "ideology": "Свобода",
+          "wonders": [
+            "The Oracle",
+            "Hanging Gardens",
+            "Forbidden Palace",
+            "Chichen Itza",
+            "Notre Dame"
+          ],
+          "wonders_built": [
+            "The Oracle",
+            "Hanging Gardens",
+            "Forbidden Palace",
+            "Chichen Itza",
+            "Notre Dame"
+          ],
+          "techs": 38,
+          "policies": 21,
+          "policy_branches": [
+            "Традиция",
+            "Честь",
+            "Меценатство",
+            "Эстетика"
+          ],
+          "first_policy": "",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "Индустриальная",
+          "score": 658,
+          "units": 17,
+          "strength": 2619,
+          "science": 232,
+          "cities": 6,
+          "population": 94,
+          "religion": "Taoism",
+          "religion_state": "Усилена",
+          "pantheon": "Oral Tradition",
+          "founder_beliefs": [
+            "Tithe",
+            "Disciples"
+          ],
+          "follower_beliefs": [
+            "Liturgical Drama",
+            "Peace Gardens"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": 111,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 1,
+          "wars_received": 0,
+          "production": 229,
+          "gold": 623,
+          "culture": 132,
+          "gold_income": -70,
+          "capital_population": 23
+        },
+        {
+          "name": "REPUNZEL2882",
+          "nation": "Болгария",
+          "alive": true,
+          "has_capital": true,
+          "capital_taken_by": "",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": 35,
+          "policies": 16,
+          "policy_branches": [
+            "Воля",
+            "Эстетика",
+            "Рационализм"
+          ],
+          "first_policy": "Воля",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "Возрождение",
+          "score": 627,
+          "units": 23,
+          "strength": 3046,
+          "science": 270,
+          "cities": 8,
+          "population": 101,
+          "religion": "Tengriism",
+          "religion_state": "Усилена",
+          "pantheon": "Goddess of the Hunt",
+          "founder_beliefs": [
+            "Hajj",
+            "Ceremonial Burial"
+          ],
+          "follower_beliefs": [
+            "Devout Performers",
+            "Religious Center"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 1,
+          "wars_received": 1,
+          "production": 264,
+          "gold": 436,
+          "culture": 144,
+          "gold_income": 26,
+          "capital_population": 15
+        },
+        {
+          "name": "plplploo",
+          "nation": "Польша",
+          "alive": true,
+          "has_capital": true,
+          "capital_taken_by": "",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [
+            "Alhambra"
+          ],
+          "wonders_built": [
+            "Alhambra"
+          ],
+          "techs": 34,
+          "policies": 14,
+          "policy_branches": [
+            "Воля",
+            "Честь"
+          ],
+          "first_policy": "",
+          "eliminated_turn": null,
+          "capital_lost_turn": null,
+          "era": "Возрождение",
+          "score": 472,
+          "units": 30,
+          "strength": 9140,
+          "science": 146,
+          "cities": 7,
+          "population": 65,
+          "religion": "Judaism",
+          "religion_state": "Усилена",
+          "pantheon": "One with Nature",
+          "founder_beliefs": [
+            "Zakat",
+            "Karma"
+          ],
+          "follower_beliefs": [
+            "Devoted Elite",
+            "Synagogues"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 2,
+          "wars_received": 1,
+          "production": 201,
+          "gold": 970,
+          "culture": 61,
+          "gold_income": 106,
+          "capital_population": 16
+        },
+        {
+          "name": "Bahahanchiklkm",
+          "nation": "Ирокезы",
+          "alive": false,
+          "has_capital": false,
+          "capital_taken_by": "Ацтеки",
+          "conquered_capitals": [],
+          "ideology": "Порядок",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": 42,
+          "policies": 21,
+          "policy_branches": [
+            "Воля",
+            "Набожность"
+          ],
+          "first_policy": "Воля",
+          "eliminated_turn": 113,
+          "capital_lost_turn": 113,
+          "era": "Индустриальная",
+          "score": 420,
+          "units": 20,
+          "strength": 4573,
+          "science": 226,
+          "cities": 4,
+          "population": 50,
+          "religion": "Christianity",
+          "religion_state": "Усилена",
+          "pantheon": "Religious Idols",
+          "founder_beliefs": [
+            "Mithraea",
+            "Kotel"
+          ],
+          "follower_beliefs": [
+            "Guruship",
+            "Indulgences",
+            "Holy Warriors"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": 103,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 2,
+          "wars_received": 2,
+          "production": 177,
+          "gold": 768,
+          "culture": 102,
+          "gold_income": 21,
+          "capital_population": 11
+        },
+        {
+          "name": "Svin_309",
+          "nation": "Майсур",
+          "alive": false,
+          "has_capital": false,
+          "capital_taken_by": "Маурья",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": 32,
+          "policies": 10,
+          "policy_branches": [
+            "Традиция",
+            "Набожность"
+          ],
+          "first_policy": "Традиция",
+          "eliminated_turn": 80,
+          "capital_lost_turn": 80,
+          "era": "Возрождение",
+          "score": 242,
+          "units": 2,
+          "strength": 308,
+          "science": 102,
+          "cities": 2,
+          "population": 27,
+          "religion": "Святые трусики Астольфа",
+          "religion_state": "Усилена",
+          "pantheon": "Work Spirituals",
+          "founder_beliefs": [
+            "Dharma",
+            "Church Property"
+          ],
+          "follower_beliefs": [
+            "Mosques",
+            "Choral Music"
+          ],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 3,
+          "wars_received": 2,
+          "production": 62,
+          "gold": 480,
+          "culture": 26,
+          "gold_income": 5,
+          "capital_population": 12
+        },
+        {
+          "name": "Laste2187",
+          "nation": "Зимбабве",
+          "alive": false,
+          "has_capital": false,
+          "capital_taken_by": "Ацтеки",
+          "conquered_capitals": [],
+          "ideology": "",
+          "wonders": [],
+          "wonders_built": [],
+          "techs": 29,
+          "policies": 10,
+          "policy_branches": [
+            "Воля",
+            "Коммерция"
+          ],
+          "first_policy": "Воля",
+          "eliminated_turn": 68,
+          "capital_lost_turn": 68,
+          "era": "Возрождение",
+          "score": 237,
+          "units": 8,
+          "strength": 592,
+          "science": 41,
+          "cities": 3,
+          "population": 26,
+          "religion": "",
+          "religion_state": "Пантеон",
+          "pantheon": "Sun God",
+          "founder_beliefs": [],
+          "follower_beliefs": [],
+          "enhancer_beliefs": [],
+          "ideology_turn": null,
+          "spaceship": [],
+          "wars": [],
+          "wars_declared": 0,
+          "wars_received": 3,
+          "production": 64,
+          "gold": 39,
+          "culture": 25,
+          "gold_income": -1,
+          "capital_population": 12
+        }
+      ],
+      "league": {
+        "cc": {
+          "nation": "Ацтеки",
+          "start": 116,
+          "plus": [
+            "Маурья",
+            "Рим",
+            "Польша"
+          ],
+          "minus": [
+            "Болгария"
+          ],
+          "abstain": [],
+          "stop": true
+        },
+        "capital_lost_turns": {
+          "Зимбабве": 68,
+          "Ирокезы": 113
+        },
+        "eliminated_turns": {
+          "Зимбабве": 68,
+          "Майсур": 80,
+          "Ирокезы": 113
+        },
+        "ideology_turns": {
+          "Маурья": 99,
+          "Ирокезы": 103,
+          "Рим": 111,
+          "Ацтеки": 112
+        }
+      },
+      "gif": "Replays/Game_S2G2.gif"
     }
   ]
 }
