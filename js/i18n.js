@@ -830,10 +830,6 @@
       'records.item.max_military_deaths_single.flavor': 'Рекордный забой',
       'records.item.max_military_deaths_single.body':
         '{player} потерял больше всего юнитов в одной партии: {value} ({game}).',
-      'records.item.most_capital_takes.title': 'Палач',
-      'records.item.most_capital_takes.flavor': 'Столицы падают к ногам',
-      'records.item.most_capital_takes.body':
-        '{player} чаще всех захватывал чужие столицы (по capital_taken_by): {value}.',
       'records.item.fewest_military_deaths.title': 'Бережливый полководец',
       'records.item.fewest_military_deaths.flavor': 'Юниты на вес золота',
       'records.item.fewest_military_deaths.body':
@@ -1812,10 +1808,6 @@
       'records.item.max_military_deaths_single.flavor': 'Record slaughter',
       'records.item.max_military_deaths_single.body':
         '{player} lost the most units in one game: {value} ({game}).',
-      'records.item.most_capital_takes.title': 'Executioner',
-      'records.item.most_capital_takes.flavor': 'Capitals fall at their feet',
-      'records.item.most_capital_takes.body':
-        '{player} captured the most enemy capitals (via capital_taken_by): {value}.',
       'records.item.fewest_military_deaths.title': 'Careful commander',
       'records.item.fewest_military_deaths.flavor': 'Units are precious',
       'records.item.fewest_military_deaths.body':

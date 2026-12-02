@@ -285,7 +285,6 @@
       maxGreatCulturePeopleGame: null,
       maxMilitaryDeathsSingle: 0,
       maxMilitaryDeathsSingleGame: null,
-      capitalTakes: 0,
       maxWondersOneTurn: 0,
       maxWondersOneTurnGame: null,
       minIdeologyTurn: Infinity,
@@ -390,22 +389,6 @@
     }
   }
 
-  function playerNameByNation(game, nation) {
-    const want = String(nation || '').trim();
-    if (!want) return null;
-    for (const s of game.survivors || []) {
-      if (String(s.nation || '').trim() !== want) continue;
-      const name = String(s.name || '').trim();
-      if (name && !isBarbarianName(name) && !s.is_barbarian) return name;
-    }
-    for (const p of game.players || []) {
-      if (String(p.nation || '').trim() !== want) continue;
-      const name = String(p.name || '').trim();
-      if (name && !isBarbarianName(name)) return name;
-    }
-    return null;
-  }
-
   function militaryDeathsInCap(game, row) {
     if (!row || !Number.isFinite(Number(row.military_deaths))) return null;
     const deathsVal = Number(row.military_deaths);
@@ -432,16 +415,6 @@
       const wp = winnerPlayer(game);
       const turn = Number(game.endedOnTurn);
       const gNum = parseGameNum(game);
-
-      // Credit capital takes before per-player loop (one event per eliminated capital).
-      for (const s of game.survivors || []) {
-        if (!s || s.is_barbarian || isBarbarianName(s.name)) continue;
-        const capBy = String(s.capital_taken_by || '').trim();
-        if (!capBy) continue;
-        const killer = playerNameByNation(game, capBy);
-        if (!killer) continue;
-        ensure(killer).capitalTakes += 1;
-      }
 
       for (const name of playerNames(game)) {
         const s = ensure(name);
@@ -942,12 +915,8 @@
       (h) => ({ gameNumber: h.stat.maxMilitaryDeathsSingleGame }),
     );
 
-    pushTop(
-      'most_capital_takes',
-      pickTop(stats, (s) => s.capitalTakes, (s) => s.capitalTakes >= 2),
-      (h) => String(h.stat.capitalTakes),
-      (h) => ({ games: h.stat.played }),
-    );
+    // most_capital_takes removed: capital_taken_by is a mirror of conquered_capitals
+    // in Games.json (same totals / same leaders), so the card duplicated most_caps.
 
     pushTop(
       'fewest_military_deaths',

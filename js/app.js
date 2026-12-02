@@ -2105,7 +2105,6 @@
             'most_wars_received',
             'most_military_deaths',
             'max_military_deaths_single',
-            'most_capital_takes',
         ],
         style: [
             'piety_first_count',
