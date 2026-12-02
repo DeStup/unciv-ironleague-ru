@@ -714,6 +714,16 @@
         return String(name || '').trim();
     }
 
+    /** Stable EN key for policy/institute names (Традиция → Tradition, Воля → Liberty). */
+    function canonicalizePolicyName(name) {
+        const raw = String(name || '').trim();
+        if (!raw) return '';
+        if (window.IronLeaguePolicyTerms && typeof IronLeaguePolicyTerms.toEnglish === 'function') {
+            return IronLeaguePolicyTerms.toEnglish(raw) || raw;
+        }
+        return raw;
+    }
+
     function populatePlayerFilter() {
         const select = document.getElementById('playerFilter');
         if (!select) return;
@@ -802,6 +812,41 @@
                 }
             }
         }
+
+        const policySelect = document.getElementById('policyFilter');
+        if (policySelect) {
+            const prev = policySelect.value;
+            // Prefer a Russian label from Games.json for display; value is EN canon.
+            const byCanon = new Map();
+            for (const g of gamesData || []) {
+                for (const s of g.survivors || []) {
+                    const raw = resolveFirstPolicy(s);
+                    if (!raw) continue;
+                    if (isInvalidFirstPolicy(raw)) continue;
+                    const canon = canonicalizePolicyName(raw);
+                    if (!canon) continue;
+                    if (!byCanon.has(canon)) byCanon.set(canon, raw);
+                }
+            }
+            const values = [...byCanon.entries()].sort((a, b) =>
+                displayPolicyName(a[1]).localeCompare(displayPolicyName(b[1]), localeTag(), localeCompareOpts())
+            );
+            policySelect.innerHTML = '';
+            const all = document.createElement('option');
+            all.value = 'all';
+            all.setAttribute('data-i18n', 'filter.policyAll');
+            all.textContent = tt('filter.policyAll');
+            policySelect.appendChild(all);
+            for (const [canon, raw] of values) {
+                const opt = document.createElement('option');
+                opt.value = canon;
+                opt.textContent = displayPolicyName(raw) || canon;
+                policySelect.appendChild(opt);
+            }
+            if ([...policySelect.options].some((o) => o.value === prev)) {
+                policySelect.value = prev;
+            }
+        }
     }
 
     function setStatsTab(tab) {
@@ -828,6 +873,20 @@
     function isInvalidFirstPolicy(name) {
         const s = String(name || '').trim().toLowerCase();
         return s === 'commerce' || s === 'коммерция';
+    }
+
+    function resolveFirstPolicy(row) {
+        if (window.IronLeaguePolicyTerms && typeof IronLeaguePolicyTerms.resolveFirstPolicy === 'function') {
+            return IronLeaguePolicyTerms.resolveFirstPolicy(row);
+        }
+        const direct = String((row && row.first_policy) || '').trim();
+        if (direct) return direct;
+        const branches = Array.isArray(row && row.policy_branches) ? row.policy_branches : [];
+        for (const b of branches) {
+            const t = String(b || '').trim();
+            if (t) return t;
+        }
+        return '';
     }
 
     function showStatsGameLinks() {
@@ -1269,7 +1328,10 @@
         if (unitLine) {
             push(tt('stat.unitDeaths'), unitLine, { wide: true });
         }
-        if (row.first_policy) push(tt('stat.firstPolicy'), displayPolicyName(row.first_policy), { wide: true });
+        {
+            const firstPol = resolveFirstPolicy(row);
+            if (firstPol) push(tt('stat.firstPolicy'), displayPolicyName(firstPol), { wide: true });
+        }
         const branches = Array.isArray(row.policy_branches)
             ? row.policy_branches.filter(Boolean) : [];
         if (branches.length) {
@@ -1717,11 +1779,13 @@
 
         const victoryFilter = document.getElementById('victoryFilter')?.value || 'all';
         const mapFilter = document.getElementById('mapFilter')?.value || 'all';
+        const policyFilter = document.getElementById('policyFilter')?.value || 'all';
         const tourMode = getPoolMode() === 'tournaments';
         const tn = getTournamentNameFilter();
 
         let filtered = gamesData.filter(game => {
             const roster = Array.isArray(game.players) ? game.players : [];
+            const survivors = Array.isArray(game.survivors) ? game.survivors : [];
             if (tourMode) {
                 if (!isTournamentGame(game)) return false;
                 if (tn && tn !== 'all' && String(game.tournamentName || '').trim() !== tn) return false;
@@ -1740,6 +1804,15 @@
             if (mapFilter !== 'all') {
                 const gameMap = canonicalizeMapName(game.map);
                 if (gameMap !== mapFilter) return false;
+            }
+            if (policyFilter !== 'all') {
+                // With a player selected: that player's first pick; else any survivor.
+                const policyHit = survivors.some((s) => {
+                    if (canonicalizePolicyName(resolveFirstPolicy(s)) !== policyFilter) return false;
+                    if (playerFilter === 'all') return true;
+                    return String(s.name || '').trim() === playerFilter;
+                });
+                if (!policyHit) return false;
             }
             return true;
         });
@@ -3179,7 +3252,7 @@
                 add('sumIdeologyTurn', 'nIdeologyTurn', s.ideology_turn);
                 add('sumGreatPeople', 'nGreatPeople', s.great_people);
 
-                const firstPol = (s.first_policy || '').trim();
+                const firstPol = resolveFirstPolicy(s);
                 if (firstPol && !isInvalidFirstPolicy(firstPol)) {
                     row.firstPolicyCounts.set(
                         firstPol,
@@ -3810,6 +3883,7 @@
     document.getElementById('relevanceFilter')?.addEventListener('change', filterGames);
     document.getElementById('victoryFilter')?.addEventListener('change', filterGames);
     document.getElementById('mapFilter')?.addEventListener('change', filterGames);
+    document.getElementById('policyFilter')?.addEventListener('change', filterGames);
 
     document.getElementById('statsSubnav')?.addEventListener('click', (e) => {
         const btn = e.target.closest('.stats-subnav-btn');

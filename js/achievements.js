@@ -481,13 +481,17 @@
           s.wondersOwned += Array.isArray(row.wonders) ? row.wonders.length : 0;
           if (row.alive === false) s.elim += 1;
           if (row.alive === true && row.has_capital === false) s.survivedNoCap += 1;
-          if (isPiety(row.first_policy)) {
+          const firstPolicy = (global.IronLeaguePolicyTerms
+            && typeof IronLeaguePolicyTerms.resolveFirstPolicy === 'function')
+            ? IronLeaguePolicyTerms.resolveFirstPolicy(row)
+            : String(row.first_policy || '').trim();
+          if (isPiety(firstPolicy)) {
             s.pietyCount += 1;
             piety = true;
           }
-          if (isTradition(row.first_policy)) s.traditionCount += 1;
-          if (isLiberty(row.first_policy)) s.libertyCount += 1;
-          if (isHonor(row.first_policy)) s.honorCount += 1;
+          if (isTradition(firstPolicy)) s.traditionCount += 1;
+          if (isLiberty(firstPolicy)) s.libertyCount += 1;
+          if (isHonor(firstPolicy)) s.honorCount += 1;
           if (isOrder(row.ideology)) s.orderCount += 1;
           if (isFreedom(row.ideology)) s.freedomCount += 1;
           if (isAutocracy(row.ideology)) s.autocracyCount += 1;

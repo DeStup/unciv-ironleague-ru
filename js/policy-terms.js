@@ -49,10 +49,28 @@
     return raw;
   }
 
+  /**
+   * Opening policy for a survivor row.
+   * Some older Games.json rows omit first_policy but still list policy_branches
+   * in adoption order — when first_policy is present it always matches branches[0].
+   */
+  function resolveFirstPolicy(row) {
+    if (!row || typeof row !== 'object') return '';
+    const direct = String(row.first_policy || '').trim();
+    if (direct) return direct;
+    const branches = Array.isArray(row.policy_branches) ? row.policy_branches : [];
+    for (const b of branches) {
+      const t = String(b || '').trim();
+      if (t) return t;
+    }
+    return '';
+  }
+
   global.IronLeaguePolicyTerms = {
     MAP: POLICY_BRANCH_MAP,
     EN: POLICY_BRANCH_EN,
     normalizeKey,
     toEnglish,
+    resolveFirstPolicy,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
